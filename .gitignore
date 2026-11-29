@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+data/
+wandb/
+checkpoints/qat_*
+checkpoints/baseline_final_backup.pth
+results/scratch.csv
